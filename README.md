@@ -4,6 +4,19 @@ Card Pair is a cream flashcard with a navy phonetic line. An admin writes a shor
 
 HEARD_PCT counts those marks and files a sentence in the form `4 of 5, 80 percent.` The switch for that job is `heardEnabled`.
 
+Website: https://imrandev.bd
+
+## Features
+
+- **Phrase and hint.** Two plain-text fields. The phrase stays on the cream face. The hint stays on the navy line.
+- **Heard and Again.** A learner marks the flip. The desk stores the mark and does not listen.
+- **HEARD_PCT.** The job files a sentence such as 4 of 5, 80 percent. from the marks on each card.
+- **heardEnabled.** When the flag is off, a job run writes no filing. Marks already saved remain.
+- **Three roles.** ADMIN, STAFF, and USER. Staff may add cards. Staff cannot edit roles or delete users.
+- **CSV.** Download cards, flips, and filing lines. Learners get their own rows. Staff can export the desk.
+- **Journal.** Essays on the navy line, the two marks, and the percent sentence. Drafts stay off the public journal.
+- **Dark and light.** The room changes. The cream card and the navy hint stay the pair you can recognise.
+
 ## What you can do
 
 - Keep a phrase on the cream face and a hint such as `GUHD MOR-ning` on the navy line.
