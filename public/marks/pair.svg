@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Cream flashcard with a navy phonetic line">
+  <rect width="320" height="180" rx="22" fill="#fff4e0"/>
+  <text x="28" y="36" fill="#1a140c" font-family="Georgia, serif" font-size="13" letter-spacing="2">CARD PAIR</text>
+  <text x="28" y="92" fill="#1a140c" font-family="Georgia, serif" font-size="36">good morning</text>
+  <rect y="128" width="320" height="52" fill="#10233f"/>
+  <text x="28" y="160" fill="#f6edd8" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">GUHD MOR-ning</text>
+</svg>
